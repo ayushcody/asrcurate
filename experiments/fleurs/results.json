@@ -1,0 +1,441 @@
+{
+ "hi": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1092,
+   "cer": 0.0405,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.0933,
+   "cer_no_digits": 0.0277
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1131,
+   "cer": 0.0395,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.0997,
+   "cer_no_digits": 0.0269
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1092,
+   "cer": 0.0405,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.0933,
+   "cer_no_digits": 0.0277
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.0989,
+   "cer": 0.0381,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.0878,
+   "cer_no_digits": 0.0268
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1851,
+   "cer": 0.0535,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.1747,
+   "cer_no_digits": 0.0494
+  },
+  "qwen": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1353,
+   "cer": 0.05,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.1281,
+   "cer_no_digits": 0.0461
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2722,
+   "cer": 0.0987,
+   "n_no_digits": 44,
+   "wer_no_digits": 0.2653,
+   "cer_no_digits": 0.0943
+  }
+ },
+ "kn": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1665,
+   "cer": 0.0408,
+   "n_no_digits": 43,
+   "wer_no_digits": 0.1366,
+   "cer_no_digits": 0.0169
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1618,
+   "cer": 0.0418,
+   "n_no_digits": 43,
+   "wer_no_digits": 0.1307,
+   "cer_no_digits": 0.0176
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1665,
+   "cer": 0.0408,
+   "n_no_digits": 43,
+   "wer_no_digits": 0.1366,
+   "cer_no_digits": 0.0169
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1445,
+   "cer": 0.0439,
+   "n_no_digits": 43,
+   "wer_no_digits": 0.116,
+   "cer_no_digits": 0.0215
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.289,
+   "cer": 0.0498,
+   "n_no_digits": 43,
+   "wer_no_digits": 0.2584,
+   "cer_no_digits": 0.0367
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.6925,
+   "cer": 0.3061,
+   "n_no_digits": 43,
+   "wer_no_digits": 0.6652,
+   "cer_no_digits": 0.2557
+  }
+ },
+ "gu": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1842,
+   "cer": 0.0653,
+   "n_no_digits": 33,
+   "wer_no_digits": 0.1208,
+   "cer_no_digits": 0.0262
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1968,
+   "cer": 0.0672,
+   "n_no_digits": 33,
+   "wer_no_digits": 0.1295,
+   "cer_no_digits": 0.0272
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1842,
+   "cer": 0.0653,
+   "n_no_digits": 33,
+   "wer_no_digits": 0.1208,
+   "cer_no_digits": 0.0262
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1842,
+   "cer": 0.0658,
+   "n_no_digits": 33,
+   "wer_no_digits": 0.1092,
+   "cer_no_digits": 0.0224
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2713,
+   "cer": 0.0652,
+   "n_no_digits": 33,
+   "wer_no_digits": 0.2373,
+   "cer_no_digits": 0.0561
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.7736,
+   "cer": 0.4754,
+   "n_no_digits": 33,
+   "wer_no_digits": 0.6507,
+   "cer_no_digits": 0.4128
+  }
+ },
+ "bn": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1514,
+   "cer": 0.0428,
+   "n_no_digits": 39,
+   "wer_no_digits": 0.1073,
+   "cer_no_digits": 0.0203
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1504,
+   "cer": 0.044,
+   "n_no_digits": 39,
+   "wer_no_digits": 0.1114,
+   "cer_no_digits": 0.0212
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1514,
+   "cer": 0.0428,
+   "n_no_digits": 39,
+   "wer_no_digits": 0.1073,
+   "cer_no_digits": 0.0203
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1413,
+   "cer": 0.039,
+   "n_no_digits": 39,
+   "wer_no_digits": 0.0924,
+   "cer_no_digits": 0.0149
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2551,
+   "cer": 0.0623,
+   "n_no_digits": 39,
+   "wer_no_digits": 0.2296,
+   "cer_no_digits": 0.0543
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.7622,
+   "cer": 0.3879,
+   "n_no_digits": 39,
+   "wer_no_digits": 0.7486,
+   "cer_no_digits": 0.3532
+  }
+ },
+ "ta": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2978,
+   "cer": 0.1242,
+   "n_no_digits": 37,
+   "wer_no_digits": 0.2649,
+   "cer_no_digits": 0.093
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.317,
+   "cer": 0.1267,
+   "n_no_digits": 37,
+   "wer_no_digits": 0.2835,
+   "cer_no_digits": 0.0953
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2978,
+   "cer": 0.1242,
+   "n_no_digits": 37,
+   "wer_no_digits": 0.2649,
+   "cer_no_digits": 0.093
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2608,
+   "cer": 0.1246,
+   "n_no_digits": 37,
+   "wer_no_digits": 0.2292,
+   "cer_no_digits": 0.0973
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.4043,
+   "cer": 0.1122,
+   "n_no_digits": 37,
+   "wer_no_digits": 0.4126,
+   "cer_no_digits": 0.1258
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.5096,
+   "cer": 0.1359,
+   "n_no_digits": 37,
+   "wer_no_digits": 0.5178,
+   "cer_no_digits": 0.1366
+  }
+ },
+ "te": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2068,
+   "cer": 0.0731,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.1537,
+   "cer_no_digits": 0.0373
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2114,
+   "cer": 0.0746,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.1568,
+   "cer_no_digits": 0.0389
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.2068,
+   "cer": 0.0731,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.1537,
+   "cer_no_digits": 0.0373
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1928,
+   "cer": 0.0716,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.1416,
+   "cer_no_digits": 0.0349
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.3516,
+   "cer": 0.0737,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.3151,
+   "cer_no_digits": 0.0631
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 1.035,
+   "cer": 0.7236,
+   "n_no_digits": 40,
+   "wer_no_digits": 1.0624,
+   "cer_no_digits": 0.7596
+  }
+ },
+ "mr": {
+  "indicconformer": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.177,
+   "cer": 0.0505,
+   "n_no_digits": 36,
+   "wer_no_digits": 0.1447,
+   "cer_no_digits": 0.03
+  },
+  "indicconformer_ctc": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1971,
+   "cer": 0.0534,
+   "n_no_digits": 36,
+   "wer_no_digits": 0.1728,
+   "cer_no_digits": 0.0338
+  },
+  "indicconformer_rnnt": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.177,
+   "cer": 0.0505,
+   "n_no_digits": 36,
+   "wer_no_digits": 0.1447,
+   "cer_no_digits": 0.03
+  },
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1684,
+   "cer": 0.0504,
+   "n_no_digits": 36,
+   "wer_no_digits": 0.1404,
+   "cer_no_digits": 0.0304
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.3014,
+   "cer": 0.0739,
+   "n_no_digits": 36,
+   "wer_no_digits": 0.2851,
+   "cer_no_digits": 0.0616
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.7914,
+   "cer": 0.2788,
+   "n_no_digits": 36,
+   "wer_no_digits": 0.7697,
+   "cer_no_digits": 0.2404
+  }
+ },
+ "en": {
+  "indictranscribe": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.066,
+   "cer": 0.043,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.0364,
+   "cer_no_digits": 0.0123
+  },
+  "mms": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.1143,
+   "cer": 0.0461,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.1021,
+   "cer_no_digits": 0.0352
+  },
+  "qwen": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.0325,
+   "cer": 0.0174,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.0211,
+   "cer_no_digits": 0.0095
+  },
+  "whisper": {
+   "n": 50,
+   "missing": 0,
+   "wer": 0.0465,
+   "cer": 0.0208,
+   "n_no_digits": 40,
+   "wer_no_digits": 0.0387,
+   "cer_no_digits": 0.0137
+  }
+ }
+}

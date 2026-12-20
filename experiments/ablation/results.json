@@ -1,0 +1,268 @@
+{
+ "speed_x_real_time_m4": {
+  "indictranscribe": 7.08,
+  "mms": 9.92,
+  "whisper": 2.1,
+  "qwen": 1.18,
+  "indicconformer_ctc": 28.36,
+  "indicconformer_rnnt": 21.62,
+  "indicconformer": 21.62
+ },
+ "corpus": {
+  "full panel": {
+   "hours": {
+    "review": 0.354,
+    "accepted": 4.391,
+    "rejected": 0.268
+   },
+   "accepted_lost": 0,
+   "accepted_lost_h": 0.0,
+   "accepted_gained": 0,
+   "accepted_text_changed": 0,
+   "decode_min_m4": 274.8,
+   "removed_h": {},
+   "decode_saved_pct": 0.0
+  },
+  "no Whisper on Indian languages": {
+   "hours": {
+    "review": 0.376,
+    "accepted": 4.315,
+    "rejected": 0.322
+   },
+   "accepted_lost": 67,
+   "accepted_lost_h": 0.084,
+   "accepted_gained": 10,
+   "accepted_text_changed": 29,
+   "decode_min_m4": 134.5,
+   "removed_h": {
+    "whisper": 4.91
+   },
+   "decode_saved_pct": 51.1
+  },
+  "no Indic-Transcribe": {
+   "hours": {
+    "rejected": 0.379,
+    "accepted": 4.224,
+    "review": 0.409
+   },
+   "accepted_lost": 43,
+   "accepted_lost_h": 0.175,
+   "accepted_gained": 13,
+   "accepted_text_changed": 7,
+   "decode_min_m4": 233.1,
+   "removed_h": {
+    "indictranscribe": 4.91
+   },
+   "decode_saved_pct": 15.2
+  },
+  "no Whisper (Indian) + no Indic-Transcribe": {
+   "hours": {
+    "rejected": 0.467,
+    "accepted": 4.136,
+    "review": 0.409
+   },
+   "accepted_lost": 113,
+   "accepted_lost_h": 0.264,
+   "accepted_gained": 18,
+   "accepted_text_changed": 29,
+   "decode_min_m4": 92.9,
+   "removed_h": {
+    "whisper": 4.91,
+    "indictranscribe": 4.91
+   },
+   "decode_saved_pct": 66.2
+  },
+  "writer + MMS only (Indian)": {
+   "hours": {
+    "rejected": 0.482,
+    "accepted": 4.082,
+    "review": 0.449
+   },
+   "accepted_lost": 135,
+   "accepted_lost_h": 0.318,
+   "accepted_gained": 16,
+   "accepted_text_changed": 25,
+   "decode_min_m4": 43.7,
+   "removed_h": {
+    "whisper": 4.91,
+    "indictranscribe": 4.91,
+    "qwen": 0.97
+   },
+   "decode_saved_pct": 84.1
+  },
+  "writer + MMS + Indic-Transcribe (Indian)": {
+   "hours": {
+    "review": 0.41,
+    "accepted": 4.274,
+    "rejected": 0.328
+   },
+   "accepted_lost": 84,
+   "accepted_lost_h": 0.124,
+   "accepted_gained": 10,
+   "accepted_text_changed": 28,
+   "decode_min_m4": 85.3,
+   "removed_h": {
+    "whisper": 4.91,
+    "qwen": 0.97
+   },
+   "decode_saved_pct": 69.0
+  },
+  "_decode_hours_per_model": {
+   "mms": 4.91,
+   "whisper": 4.91,
+   "indicconformer": 4.91,
+   "indictranscribe": 4.91,
+   "qwen": 0.97
+  },
+  "cascade: writer+MMS first (no language check in tier 1)": {
+   "hours": {
+    "review": 0.345,
+    "accepted": 4.4,
+    "rejected": 0.268
+   },
+   "decode_min_m4": 78.4,
+   "decode_saved_pct": 71.5,
+   "status_differs_from_full": 16,
+   "status_differs_s": 33.3,
+   "accepted_text_differs": 25,
+   "escalated_h": 0.828
+  },
+  "cascade: writer+MMS+Indic-Transcribe first": {
+   "hours": {
+    "review": 0.346,
+    "accepted": 4.398,
+    "rejected": 0.268
+   },
+   "decode_min_m4": 106.9,
+   "decode_saved_pct": 61.1,
+   "status_differs_from_full": 10,
+   "status_differs_s": 27.6,
+   "accepted_text_differs": 28,
+   "escalated_h": 0.636
+  },
+  "cascade: same, settle only clear accepts (margin 0.05, >= 2 s)": {
+   "hours": {
+    "review": 0.353,
+    "accepted": 4.392,
+    "rejected": 0.268
+   },
+   "decode_min_m4": 108.5,
+   "decode_saved_pct": 60.5,
+   "status_differs_from_full": 2,
+   "status_differs_s": 5.4,
+   "accepted_text_differs": 26,
+   "escalated_h": 0.679
+  },
+  "cascade: same, margin 0.15, >= 2 s (shipped)": {
+   "hours": {
+    "review": 0.354,
+    "accepted": 4.391,
+    "rejected": 0.268
+   },
+   "decode_min_m4": 109.9,
+   "decode_saved_pct": 60.0,
+   "status_differs_from_full": 0,
+   "status_differs_s": 0.0,
+   "accepted_text_differs": 25,
+   "escalated_h": 0.724
+  }
+ },
+ "fleurs_gate": {
+  "MMS": {
+   "verified": {
+    "n": 271,
+    "wer": 0.1379
+   },
+   "all": {
+    "n": 272,
+    "wer": 0.1391
+   },
+   "unverified": {
+    "n": 1,
+    "wer": 0.875
+   },
+   "verified_share": 0.996,
+   "per_lang_verified": {
+    "mr": 1.0,
+    "gu": 1.0,
+    "te": 1.0,
+    "kn": 1.0,
+    "bn": 1.0,
+    "hi": 0.98,
+    "ta": 1.0
+   }
+  },
+  "MMS + Whisper": {
+   "verified": {
+    "n": 271,
+    "wer": 0.1379
+   },
+   "all": {
+    "n": 272,
+    "wer": 0.1391
+   },
+   "unverified": {
+    "n": 1,
+    "wer": 0.875
+   },
+   "verified_share": 0.996,
+   "per_lang_verified": {
+    "mr": 1.0,
+    "gu": 1.0,
+    "te": 1.0,
+    "kn": 1.0,
+    "bn": 1.0,
+    "hi": 0.98,
+    "ta": 1.0
+   }
+  },
+  "MMS + Qwen (Hindi)": {
+   "verified": {
+    "n": 271,
+    "wer": 0.1379
+   },
+   "all": {
+    "n": 272,
+    "wer": 0.1391
+   },
+   "unverified": {
+    "n": 1,
+    "wer": 0.875
+   },
+   "verified_share": 0.996,
+   "per_lang_verified": {
+    "mr": 1.0,
+    "gu": 1.0,
+    "te": 1.0,
+    "kn": 1.0,
+    "bn": 1.0,
+    "hi": 0.98,
+    "ta": 1.0
+   }
+  },
+  "MMS + Whisper + Qwen": {
+   "verified": {
+    "n": 271,
+    "wer": 0.1379
+   },
+   "all": {
+    "n": 272,
+    "wer": 0.1391
+   },
+   "unverified": {
+    "n": 1,
+    "wer": 0.875
+   },
+   "verified_share": 0.996,
+   "per_lang_verified": {
+    "mr": 1.0,
+    "gu": 1.0,
+    "te": 1.0,
+    "kn": 1.0,
+    "bn": 1.0,
+    "hi": 0.98,
+    "ta": 1.0
+   }
+  }
+ }
+}

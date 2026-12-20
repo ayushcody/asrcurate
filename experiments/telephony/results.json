@@ -1,0 +1,37 @@
+{
+ "hi": {
+  "n": 20,
+  "wer_clean": 0.0853,
+  "wer_phone": 0.0889,
+  "cer_clean": 0.0222,
+  "cer_phone": 0.0233
+ },
+ "kn": {
+  "n": 20,
+  "wer_clean": 0.1497,
+  "wer_phone": 0.1527,
+  "cer_clean": 0.0174,
+  "cer_phone": 0.0224
+ },
+ "ta": {
+  "n": 20,
+  "wer_clean": 0.2163,
+  "wer_phone": 0.2351,
+  "cer_clean": 0.0817,
+  "cer_phone": 0.0894
+ },
+ "bn": {
+  "n": 20,
+  "wer_clean": 0.1247,
+  "wer_phone": 0.1198,
+  "cer_clean": 0.0211,
+  "cer_phone": 0.0211
+ },
+ "pooled": {
+  "n": 80,
+  "wer_clean": 0.1345,
+  "wer_phone": 0.1389,
+  "cer_clean": 0.0361,
+  "cer_phone": 0.0396
+ }
+}

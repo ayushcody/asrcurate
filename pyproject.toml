@@ -1,0 +1,21 @@
+[project]
+name = "asrcurate"
+version = "1.0.0"
+description = "Curate unlabelled multilingual conversational audio into a validated, supervised ASR dataset"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy", "soundfile", "soxr", "pyyaml", "pandas", "pyarrow", "jiwer", "onnxruntime",
+  "silero-vad>=5", "torch", "indic-transliteration", "transformers>=4.46", "speechbrain>=1.0", "scikit-learn", "matplotlib",
+]
+
+[project.optional-dependencies]
+cuda = ["faster-whisper>=1.1", "onnxruntime-gpu", "qwen-asr"]   # Whisper, IndicConformer (ONNX), Qwen3-ASR on NVIDIA GPUs
+apple = ["mlx-whisper"]                 # Whisper on Apple silicon
+diarization = ["pyannote.audio>=4"]     # gated model: accept terms on Hugging Face first
+dev = ["pytest"]
+
+[project.scripts]
+asrcurate = "asrcurate.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["asrcurate*"]

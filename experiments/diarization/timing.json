@@ -1,0 +1,85 @@
+{
+ "ecapa": {
+  "audio_024.fast": 0.0323,
+  "audio_024.natural": 0.0238,
+  "audio_034.fast": 0.0262,
+  "audio_034.natural": 0.0226,
+  "audio_038.fast": 0.026,
+  "audio_038.natural": 0.0226,
+  "audio_042.fast": 0.0269,
+  "audio_042.natural": 0.0238,
+  "audio_043.fast": 0.0263,
+  "audio_043.natural": 0.0199
+ },
+ "ecapa[window_sec=1.0,hop_sec=0.25]": {
+  "audio_024.fast": 0.0624,
+  "audio_024.natural": 0.0491,
+  "audio_034.fast": 0.0549,
+  "audio_034.natural": 0.0456,
+  "audio_038.fast": 0.0551,
+  "audio_038.natural": 0.0455,
+  "audio_042.fast": 0.056,
+  "audio_042.natural": 0.0482,
+  "audio_043.fast": 0.0549,
+  "audio_043.natural": 0.0368
+ },
+ "ecapa[window_sec=1.5,hop_sec=0.25]": {
+  "audio_024.fast": 0.0742,
+  "audio_024.natural": 0.0609,
+  "audio_034.fast": 0.0709,
+  "audio_034.natural": 0.0558,
+  "audio_038.fast": 0.0708,
+  "audio_038.natural": 0.0546,
+  "audio_042.fast": 0.0752,
+  "audio_042.natural": 0.0647,
+  "audio_043.fast": 0.0755,
+  "audio_043.natural": 0.043
+ },
+ "ecapa[window_sec=0.75,hop_sec=0.25]": {
+  "audio_024.fast": 0.0544,
+  "audio_024.natural": 0.0429,
+  "audio_034.fast": 0.0465,
+  "audio_034.natural": 0.0402,
+  "audio_038.fast": 0.0468,
+  "audio_038.natural": 0.0405,
+  "audio_042.fast": 0.0477,
+  "audio_042.natural": 0.042,
+  "audio_043.fast": 0.0471,
+  "audio_043.natural": 0.0344
+ },
+ "ecapa[window_sec=1.0,hop_sec=0.25,two=1]": {
+  "audio_024.fast": 0.0596,
+  "audio_024.natural": 0.0525,
+  "audio_034.fast": 0.0831,
+  "audio_034.natural": 0.0473,
+  "audio_038.fast": 0.0576,
+  "audio_038.natural": 0.0481,
+  "audio_042.fast": 0.0593,
+  "audio_042.natural": 0.0527,
+  "audio_043.fast": 0.0592,
+  "audio_043.natural": 0.0398
+ },
+ "ecapa[window_sec=1.0,hop_sec=0.25,resmooth=1.0,minfr=3]": {
+  "audio_024.fast": 0.2187,
+  "audio_024.natural": 0.2558,
+  "audio_034.fast": 0.2177,
+  "audio_034.natural": 0.1994,
+  "audio_038.fast": 0.2081,
+  "audio_038.natural": 0.2172,
+  "audio_042.fast": 0.2131,
+  "audio_042.natural": 0.2311,
+  "audio_043.fast": 0.2031,
+  "audio_043.natural": 0.131
+ },
+ "sortformer_1s_mps": {
+  "audio_034.fast": 0.1682
+ },
+ "pyannote": {
+  "audio_024.fast": 0.901,
+  "audio_024.natural": 0.8105,
+  "audio_034.fast": 1.1059,
+  "audio_034.natural": 0.9667,
+  "audio_038.fast": 0.9498,
+  "audio_038.natural": 1.024
+ }
+}

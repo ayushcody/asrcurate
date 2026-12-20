@@ -1,0 +1,44 @@
+{
+ "indictranscribe": {
+  "clips": 400,
+  "audio_s": 4968.0,
+  "wall_s": 702,
+  "device": "mps",
+  "x_real_time": 7.08
+ },
+ "mms": {
+  "clips": 400,
+  "audio_s": 4968.0,
+  "wall_s": 501,
+  "device": "mps",
+  "x_real_time": 9.92
+ },
+ "whisper": {
+  "clips": 400,
+  "audio_s": 4968.0,
+  "wall_s": 2366,
+  "device": "mps",
+  "x_real_time": 2.1
+ },
+ "qwen": {
+  "clips": 100,
+  "audio_s": 1062.0,
+  "wall_s": 898,
+  "device": "mps",
+  "x_real_time": 1.18
+ },
+ "indicconformer_ctc": {
+  "clips": 350,
+  "audio_s": 4492.9,
+  "wall_s": 158.4,
+  "device": "cpu",
+  "x_real_time": 28.36
+ },
+ "indicconformer_rnnt": {
+  "clips": 350,
+  "audio_s": 4492.9,
+  "wall_s": 207.8,
+  "device": "cpu",
+  "x_real_time": 21.62
+ }
+}

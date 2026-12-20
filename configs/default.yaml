@@ -1,0 +1,236 @@
+# asrcurate default configuration.
+# Every threshold lives here; every model is pinned. Stage caches are keyed on the
+# hash of the sections a stage reads, so editing a value re-runs exactly the stages
+# that depend on it.
+
+run:
+  name: gnani_sample_v1
+  input_dir: data/raw/combined_audio
+  work_dir: data/work
+  output_dir: data/output
+  device: auto            # auto | cuda | mps | cpu
+  seed: 13
+
+ingest:
+  target_sr: 16000
+  conversation_min_sec: 60      # longer files are conversations (diarize); shorter are clips
+  stereo:
+    # a stereo file is treated as one-speaker-per-channel when the channels are
+    # uncorrelated and both carry signal; otherwise it is downmixed
+    split_max_abs_corr: 0.3
+    min_channel_dbfs: -55
+
+vad:
+  backend: silero
+  threshold: 0.5
+  min_speech_ms: 250
+  min_silence_ms: 300
+  speech_pad_ms: 30
+
+diarization:
+  backend: pyannote             # pyannote | ecapa (fallback, no gated model needed)
+  pyannote_model: pyannote/speaker-diarization-community-1
+  pyannote_revision: null       # pin to a commit sha for full reproducibility
+  ecapa_model: speechbrain/spkrec-ecapa-voxceleb
+  ecapa_window_sec: 1.5
+  ecapa_hop_sec: 0.75
+  ecapa_cluster_threshold: 0.7  # cosine distance for agglomerative clustering
+
+segmentation:
+  min_sec: 1.0              # shorter segments are dropped
+  short_sec: 3.0            # 1-3 s segments are kept but flagged `short`
+  max_sec: 30.0             # Whisper window; long runs are split at the deepest pause
+  merge_gap_sec: 0.8        # join same-speaker speech separated by at most this
+  pad_sec: 0.15             # silence kept at each edge (never into a neighbour's speech)
+  max_overlap_ratio: 0.10   # more overlapped speech than this -> hard reject
+  bleed_db: 10.0            # stereo: speech this much quieter than the other channel is crosstalk
+
+quality:
+  dnsmos_url: https://github.com/microsoft/DNS-Challenge/raw/master/DNSMOS/DNSMOS/sig_bak_ovr.onnx
+  # veto only distorted speech; noisy-but-intelligible speech is kept, tiered and verified
+  # harder downstream (on this corpus an OVRL>=2.0 veto would have dropped 10% of segments,
+  # half of two noisy recordings whose speech itself scores SIG ~3.0)
+  min_dnsmos_sig: 2.3
+  min_dnsmos_ovrl: 1.5
+  tiers: {clean: 3.0, moderate: 2.3}   # OVRL bands for the quality_tier column
+  min_snr_db: 3.0
+  max_clip_ratio: 0.01
+
+lid:
+  # candidate set: the 22 scheduled Indian languages + English. Restricting the label
+  # space is what fixes most short-clip LID errors (Whisper alone picked Korean,
+  # Japanese, Spanish... on this data).
+  languages: [as, bn, brx, doi, en, gu, hi, kn, kok, ks, mai, ml, mni, mr, ne, or, pa, sa, sat, sd, ta, te, ur]
+  models:
+    mms: {name: facebook/mms-lid-256, weight: 1.0}
+    voxlingua: {name: speechbrain/lang-id-voxlingua107-ecapa, weight: 0.6}
+  prior:
+    level: speaker          # speaker-turn prior inside a recording; clips have none
+    weight: 1.0             # exponent on the prior (0 disables)
+    min_sec_for_prior: 3.0  # only segments at least this long build the prior
+  min_confidence: 0.60      # below -> `lid_uncertain` (review)
+
+asr:
+  whisper:
+    model: large-v3                 # faster-whisper on CUDA, mlx-community/whisper-large-v3-mlx on Apple
+    backend: auto                   # auto | faster-whisper | mlx (pin to reuse cached GPU hypotheses on a Mac)
+    compute_type: float16
+    beam_size: 5
+    temperature: 0.0                # deterministic; no temperature fallback (honest confidence)
+    condition_on_previous_text: false
+  # The ASR panel: which transcribers vote on each language. A model is dropped
+  # automatically for a language it does not support (Whisper: 99 languages, IndicConformer:
+  # the 22 scheduled Indian languages, Qwen3-ASR: the `qwen.languages` below), so every
+  # language gets every model that can actually hear it.
+  models:
+    default: [mms, indicconformer, whisper, indictranscribe]
+    hi: [mms, indicconformer, whisper, qwen, indictranscribe]
+    en: [whisper, qwen, mms, indictranscribe]
+  # Escalation: the slowest checkers run only where the cheap tier cannot decide. Whisper
+  # costs 51% of all decode time and is 50-106% WER on Indian languages (experiments/fleurs);
+  # Qwen runs at 1.2x real time on the Mac. Tier 1 = writer + MMS + Indic-Transcribe (its
+  # language check must see every segment); a segment it accepts with score >= accept_score +
+  # margin and duration >= min_duration is settled. Measured (experiments/ablation): identical
+  # decisions to the full panel on all 2,266 segments, 60% less decode time. The margin was
+  # chosen on this corpus; margin 0.05 changes 2 segments (5 s).
+  escalation:
+    enabled: true
+    models: [whisper, qwen]
+    skip_langs: [en]          # English: Qwen writes and Whisper is the strongest checker
+    margin: 0.15
+    min_duration: 2.0
+  # One specialist per language writes the transcript; the rest of the panel checks it.
+  # With three or more sane hypotheses the transcript of record is the consensus (the text
+  # most other models agree with), ties going to this order; with fewer, the first sane
+  # one in this order. The order follows measured WER on FLEURS (experiments/fleurs).
+  primary: {default: [indicconformer, mms, whisper], en: [qwen, whisper, mms]}
+  # Models that vote but never write: their text is never exported (licence: see below).
+  checker_only: [indictranscribe]
+  # Models too close to be independent evidence count as one voter: a writer is never verified
+  # by its own family. Measured on this corpus: median phonetic distance 0.0 between these two
+  # in Kannada and Hindi, against 0.05-0.30 to every other model.
+  families: [[indicconformer, indictranscribe]]
+  lang_resolution:
+    enabled: true
+    min_candidate_prob: 0.10   # LID candidates considered for CTC re-scoring
+    relabel_margin: 0.15       # nats/frame the alternative adapter must win by (plus a 2nd vote)
+  indicconformer:
+    model: ai4bharat/indic-conformer-600m-multilingual   # gated on Hugging Face (MIT licence)
+    revision: 2a77d305038dfc502fd9464e7d028b90381976cb
+    local_dir: models/indic-conformer-600m-multilingual  # used when present: no token needed
+    decoding: rnnt
+    long_form:            # decode segments longer than max_piece_s again in pause-split pieces;
+      max_piece_s: 12     # the pieces replace the whole-segment text only when it is shorter
+      min_piece_s: 3      # than keep_whole_ratio x their length (speech was dropped)
+      keep_whole_ratio: 0.6
+  qwen:
+    model: Qwen/Qwen3-ASR-1.7B                           # Apache-2.0, not gated
+    revision: 7278e1e70fe206f11671096ffdd38061171dd6e5
+    dtype: float16                                        # T4 has no bfloat16
+    batch_size: 8
+    languages: {hi: Hindi, en: English}                   # the only ones it supports here
+  indictranscribe:
+    # Bodhan AI Indic Open Model Licence: a model "trained substantially on Output" of this
+    # one is a Derivative, and hosting a Derivative for third parties needs Bodhan's written
+    # approval. A training corpus must therefore not carry its text: checker only.
+    model: bodhan-ai/indic-transcribe-core                # gated on Hugging Face
+    revision: e083ab7dfeeddcb5c0b4a2d7df53f53e7b0f1537
+    dtype: auto                                           # bf16 on CUDA, fp32 elsewhere
+    mode: native
+  batch_size: 16
+
+text:
+  keep_punctuation: true
+  # one script per language; transcripts in another script are rejected, not "fixed"
+  scripts:
+    as: Bengali
+    bn: Bengali
+    brx: Devanagari
+    doi: Devanagari
+    en: Latin
+    gu: Gujarati
+    hi: Devanagari
+    kn: Kannada
+    kok: Devanagari
+    ks: Arabic
+    mai: Devanagari
+    ml: Malayalam
+    mni: Bengali
+    mr: Devanagari
+    ne: Devanagari
+    or: Oriya
+    pa: Gurmukhi
+    sa: Devanagari
+    sat: Ol_Chiki
+    sd: Arabic
+    ta: Tamil
+    te: Telugu
+    ur: Arabic
+
+validate:
+  whisper:
+    max_compression_ratio: 2.4
+    min_avg_logprob: -1.0
+    max_no_speech_prob: 0.6
+  repetition:
+    min_unique_word_ratio: 0.4      # Granary
+    max_ngram_repeats: 4            # same 3-gram more than this many times
+    max_word_chars: 40              # Granary uses 25 for European; agglutinative Indic needs more
+  min_script_purity: 0.90           # share of letters in the language's script
+  chars_per_sec:
+    min: 3.0
+    max: 25.0
+    min_speech_sec: 2.0             # below this a low rate is a drawn-out filler ("haa"), not missing words
+    robust_z: 3.5                   # per-language MAD outlier test on top of the bounds
+  agreement:
+    # measured on the phonetic key (see textnorm.phonetic_key), which ignores spelling and
+    # script differences between models. Null distribution on this corpus (MMS text vs the
+    # verifier's text for a *different* segment): 1st percentile ~0.60 in every language.
+    metric: phonetic
+    accept_cer: 0.25                # well below chance
+    review_cer: 0.50                # above this the models heard different things
+    min_verified_fraction: 0.6      # a truncated/looping verifier must still cover this much
+  hallucination_phrases: configs/hallucination_phrases.txt
+  lang_rescue:                      # clear language-only disputes with recording-level evidence (asrcurate/langrescue.py)
+    enabled: true                   # replayed on this corpus: 48 review->accepted, 0 overrides on agreed labels
+    clean_min_conf: 0.95            # a "clean" segment: all LID models agree at >= this confidence ...
+    clean_min_sec: 2.0              # ... and it is at least this long
+    min_source_sec: 30              # seconds of clean audio needed before a recording has a language
+    min_source_share: 0.90          # share of it in one language
+    checker_min_p: 0.90             # Indic-Transcribe's LID must be this sure
+    max_agreement_cer: 0.25         # confirm only when independent models match the text (= accept_cer)
+  speaker_check:                    # second opinion on WHO speaks, mono calls only (asrcurate/speakercheck.py)
+    enabled: true
+    source: data/work/diar/sortformer_30s   # RTTMs from tools/diarize_sortformer.py (NVIDIA Streaming Sortformer)
+    min_share: 0.05                 # fold Sortformer speakers holding < 5% of a recording
+    # thresholds from experiments/diarization: Sortformer's overlap frames are 84-87% right on busy
+    # conversation but 45% on calm calls, and a transcript 4 ASR models agree on survived light overlap
+    max_other_share: 0.30           # > 30% of the voiced frames belong to another speaker -> review: speaker_mixed
+    max_overlap_share: 0.30         # > 30% of the segment has two speakers at once -> review: overlap_detected
+    flag_overlap_share: 0.10        # > 10% -> `overlap` in flags (metadata for training filters), no status change
+
+decide:
+  accept_score: 0.75
+  # grades of the accepted set, by native-script CER to the closest independent checker; each
+  # band's expected WER is measured in experiments/calibration/results.md. All are accepted.
+  tiers:                              # above the last band: bronze
+    gold: 0.10
+    silver: 0.30
+    by_lang:                          # experiments/calibration: Tamil WER ~26% even at agreement <= 0.10 (no gold); ~28% up to 0.30
+      ta: {gold: null, silver: 0.30}
+  review_score: 0.40
+  max_chance_p: 0.01                # accepted agreement must beat 99% of mismatched pairs in its language
+  calibration_model: null           # path to a fitted logistic model (tools/calibrate.py)
+  human_labels_dir: data/human_labels   # decisions saved from the review pages; a person has the last word
+
+fillers:                    # "hmm", "aa" (fillers) and "haan", "accha", "ok" (backchannels): set aside, not rejected
+  enabled: true
+  quick_decode: true        # clips too short for the main pipeline get one IndicConformer pass in the speaker's language
+  min_sec: 0.25             # shorter than this is a click, not a word
+  max_sec: 6.0              # a longer "filler" is a misheard sentence
+  max_words: 4
+
+export:
+  audio_format: flac
+  splits: {train: 0.8, dev: 0.1, test: 0.1}   # assigned by speaker, never by segment
+  include_review: false

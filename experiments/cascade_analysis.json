@@ -1,0 +1,1720 @@
+{
+ "universe": {
+  "rows_total": 2266,
+  "rows_live": 1947,
+  "hours_live": 4.912893055555555,
+  "hard_fail_excluded": 319,
+  "reference_status_pct_hours": {
+   "accepted": 79.32492254648555,
+   "review": 9.109172209291708,
+   "rejected": 11.565905244222755
+  },
+  "specialist_ctc_missing": 77,
+  "rates_min_per_audio_hour": {
+   "whisper": 8.571428571428571,
+   "mms": 3.6734693877551017,
+   "indicconformer": 2.0366598778004072,
+   "qwen": 7.731958762886598
+  }
+ },
+ "sweep": {
+  "ctc": [
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1867,
+    "hours_skip": 4.719251388888889,
+    "pct_seg_skip": 95.89111453518233,
+    "pct_hours_skip": 96.05850026701286,
+    "base_min": 77.66926237803412,
+    "cascade_min": 30.06209347769043,
+    "pct_time_saved": 61.29473544969266,
+    "t4_pct_saved": 70.3498548656336,
+    "skipped_status_pct_hours": {
+     "accepted": 81.81582472031668,
+     "review": 7.88893954167048,
+     "rejected": 10.295235738012826
+    },
+    "skipped_status_n": {
+     "rejected": 223,
+     "accepted": 1422,
+     "review": 222
+    },
+    "false_accept_hours": 0.8581569444444445,
+    "false_accept_pct_of_skipped_hours": 18.184175279683306,
+    "false_accept_reasons_hours": {
+     "low_confidence_score": 0.3962266666666668,
+     "agreement_above_accept_threshold": 0.1568138888888889,
+     "lid_ctc_conflict": 0.10616777777777776,
+     "score_in_review_band": 0.10434555555555557,
+     "lid_models_disagree": 0.09415111111111112,
+     "implausible_speaking_rate": 0.08963138888888887,
+     "lid_uncertain": 0.018963888888888884,
+     "speaking_rate_outlier": 0.007823611111111111,
+     "agreement_near_chance": 0.004881944444444446,
+     "digits_need_verbalization": 0.0033972222222222225,
+     "code_mixed_latin": 0.0026861111111111113,
+     "verifier_unusable": 0.0021694444444444443,
+     "verifier_script_conflict": 0.000975,
+     "whisper_low_confidence": 0.00033055555555555556
+    },
+    "accepted_hours_not_skipped": 0.036054166666666665,
+    "skipped_text_is_specialist_pct_hours": 96.40961181166622,
+    "threshold": null
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 264,
+    "hours_skip": 0.8264127777777778,
+    "pct_seg_skip": 13.559322033898304,
+    "pct_hours_skip": 16.821306070223955,
+    "base_min": 77.66926237803412,
+    "cascade_min": 69.83575649929087,
+    "pct_time_saved": 10.085721994649289,
+    "t4_pct_saved": 11.575693627408645,
+    "skipped_status_pct_hours": {
+     "accepted": 99.17649439377551,
+     "review": 0.8235056062244922,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 261,
+     "review": 3
+    },
+    "false_accept_hours": 0.006805555555555555,
+    "false_accept_pct_of_skipped_hours": 0.8235056062244922,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.006805555555555556,
+     "lid_models_disagree": 0.006805555555555556
+    },
+    "accepted_hours_not_skipped": 3.0775413888888887,
+    "skipped_text_is_specialist_pct_hours": 99.47984696912962,
+    "threshold": -0.5
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 389,
+    "hours_skip": 1.2170344444444443,
+    "pct_seg_skip": 19.97945557267591,
+    "pct_hours_skip": 24.77225599421929,
+    "base_min": 77.66926237803412,
+    "cascade_min": 65.8193362489227,
+    "pct_time_saved": 15.25690571314443,
+    "t4_pct_saved": 17.51082037868146,
+    "skipped_status_pct_hours": {
+     "accepted": 99.25821509662377,
+     "review": 0.7417849033762397,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 385,
+     "review": 4
+    },
+    "false_accept_hours": 0.009027777777777777,
+    "false_accept_pct_of_skipped_hours": 0.7417849033762397,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.009027777777777777,
+     "lid_models_disagree": 0.009027777777777777,
+     "lid_uncertain": 0.0022222222222222222
+    },
+    "accepted_hours_not_skipped": 2.6891419444444447,
+    "skipped_text_is_specialist_pct_hours": 99.2331541789651,
+    "threshold": -0.6
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 499,
+    "hours_skip": 1.5620783333333335,
+    "pct_seg_skip": 25.629173086800204,
+    "pct_hours_skip": 31.795488232069648,
+    "base_min": 77.66926237803412,
+    "cascade_min": 62.171003197867215,
+    "pct_time_saved": 19.954173254193297,
+    "t4_pct_saved": 22.902018943345404,
+    "skipped_status_pct_hours": {
+     "accepted": 99.038140426163,
+     "review": 0.9618595738369927,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 491,
+     "review": 8
+    },
+    "false_accept_hours": 0.015025,
+    "false_accept_pct_of_skipped_hours": 0.9618595738369927,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.015025000000000002,
+     "lid_models_disagree": 0.015025000000000002,
+     "lid_uncertain": 0.0022222222222222222
+    },
+    "accepted_hours_not_skipped": 2.3500952777777777,
+    "skipped_text_is_specialist_pct_hours": 99.40254098795018,
+    "threshold": -0.7
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 629,
+    "hours_skip": 1.9731575000000001,
+    "pct_seg_skip": 32.30611196712891,
+    "pct_hours_skip": 40.16284249804158,
+    "base_min": 77.66926237803412,
+    "cascade_min": 57.85981284440626,
+    "pct_time_saved": 25.504876610274387,
+    "t4_pct_saved": 29.272732066383245,
+    "skipped_status_pct_hours": {
+     "accepted": 99.01032848225356,
+     "review": 0.9896715177464434,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 620,
+     "review": 9
+    },
+    "false_accept_hours": 0.01952777777777778,
+    "false_accept_pct_of_skipped_hours": 0.9896715177464434,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.015025000000000002,
+     "lid_models_disagree": 0.015025000000000002,
+     "agreement_above_accept_threshold": 0.004502777777777778,
+     "lid_uncertain": 0.0022222222222222222
+    },
+    "accepted_hours_not_skipped": 1.9435188888888888,
+    "skipped_text_is_specialist_pct_hours": 99.52701303480447,
+    "threshold": -0.8
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 761,
+    "hours_skip": 2.3615383333333333,
+    "pct_seg_skip": 39.08577298407807,
+    "pct_hours_skip": 48.06818114355001,
+    "base_min": 77.66926237803412,
+    "cascade_min": 53.59845675702282,
+    "pct_time_saved": 30.99141781964295,
+    "t4_pct_saved": 35.569804318374366,
+    "skipped_status_pct_hours": {
+     "accepted": 99.00923809315444,
+     "review": 0.9907619068455613,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 748,
+     "review": 13
+    },
+    "false_accept_hours": 0.023397222222222222,
+    "false_accept_pct_of_skipped_hours": 0.9907619068455613,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.018894444444444446,
+     "lid_models_disagree": 0.018894444444444446,
+     "agreement_above_accept_threshold": 0.004502777777777778,
+     "lid_uncertain": 0.0022222222222222222
+    },
+    "accepted_hours_not_skipped": 1.5590075,
+    "skipped_text_is_specialist_pct_hours": 99.52746197217492,
+    "threshold": -0.9
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 860,
+    "hours_skip": 2.639284166666667,
+    "pct_seg_skip": 44.17051874678993,
+    "pct_hours_skip": 53.7215880097804,
+    "base_min": 77.66926237803412,
+    "cascade_min": 50.84246362987502,
+    "pct_time_saved": 34.53978823384071,
+    "t4_pct_saved": 39.64237828116113,
+    "skipped_status_pct_hours": {
+     "accepted": 98.65251762814894,
+     "review": 1.2917012535911725,
+     "rejected": 0.055781118259864856
+    },
+    "skipped_status_n": {
+     "accepted": 842,
+     "rejected": 1,
+     "review": 17
+    },
+    "false_accept_hours": 0.03556388888888889,
+    "false_accept_pct_of_skipped_hours": 1.3474823718510371,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.022477777777777777,
+     "lid_models_disagree": 0.022477777777777777,
+     "agreement_above_accept_threshold": 0.011613888888888889,
+     "lid_uncertain": 0.0022222222222222222,
+     "low_confidence_score": 0.0014722222222222222
+    },
+    "accepted_hours_not_skipped": 1.2934283333333334,
+    "skipped_text_is_specialist_pct_hours": 99.19414176171294,
+    "threshold": -1.0
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 940,
+    "hours_skip": 2.8714605555555552,
+    "pct_seg_skip": 48.2794042116076,
+    "pct_hours_skip": 58.44744681157826,
+    "base_min": 77.66926237803412,
+    "cascade_min": 48.37528622437676,
+    "pct_time_saved": 37.71630533978404,
+    "t4_pct_saved": 43.28816475436853,
+    "skipped_status_pct_hours": {
+     "accepted": 98.52639839307486,
+     "review": 1.4087875140583703,
+     "rejected": 0.06481409286679311
+    },
+    "skipped_status_n": {
+     "accepted": 915,
+     "review": 23,
+     "rejected": 2
+    },
+    "false_accept_hours": 0.04231388888888889,
+    "false_accept_pct_of_skipped_hours": 1.4736016069251634,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.028199999999999996,
+     "lid_models_disagree": 0.026477777777777777,
+     "agreement_above_accept_threshold": 0.011613888888888889,
+     "lid_uncertain": 0.005861111111111111,
+     "low_confidence_score": 0.0018611111111111111,
+     "score_in_review_band": 0.0006388888888888888
+    },
+    "accepted_hours_not_skipped": 1.0680019444444444,
+    "skipped_text_is_specialist_pct_hours": 99.05141189278628,
+    "threshold": -1.1
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1069,
+    "hours_skip": 3.2029791666666663,
+    "pct_seg_skip": 54.90498202362609,
+    "pct_hours_skip": 65.19537735601025,
+    "base_min": 77.66926237803412,
+    "cascade_min": 44.91165345559921,
+    "pct_time_saved": 42.17576930626187,
+    "t4_pct_saved": 48.4064288355917,
+    "skipped_status_pct_hours": {
+     "accepted": 98.11516621894981,
+     "review": 1.8267281545609664,
+     "rejected": 0.0581056264892277
+    },
+    "skipped_status_n": {
+     "accepted": 1032,
+     "review": 35,
+     "rejected": 2
+    },
+    "false_accept_hours": 0.06037083333333333,
+    "false_accept_pct_of_skipped_hours": 1.8848337810501945,
+    "false_accept_reasons_hours": {
+     "lid_ctc_conflict": 0.03928472222222222,
+     "lid_models_disagree": 0.035573611111111104,
+     "agreement_above_accept_threshold": 0.01758611111111111,
+     "lid_uncertain": 0.005861111111111111,
+     "low_confidence_score": 0.0018611111111111111,
+     "score_in_review_band": 0.0006388888888888888,
+     "speaking_rate_outlier": 0.0006111111111111112,
+     "agreement_near_chance": 0.00038888888888888887
+    },
+    "accepted_hours_not_skipped": 0.7545402777777778,
+    "skipped_text_is_specialist_pct_hours": 98.7594188570103,
+    "threshold": -1.25
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1225,
+    "hours_skip": 3.5805675,
+    "pct_seg_skip": 62.91730868002055,
+    "pct_hours_skip": 72.88103892168084,
+    "base_min": 77.66926237803412,
+    "cascade_min": 41.30744147719956,
+    "pct_time_saved": 46.81623049779105,
+    "t4_pct_saved": 53.732429004099146,
+    "skipped_status_pct_hours": {
+     "accepted": 96.94543299816766,
+     "review": 2.8939779332000675,
+     "rejected": 0.16058906863227687
+    },
+    "skipped_status_n": {
+     "accepted": 1164,
+     "review": 58,
+     "rejected": 3
+    },
+    "false_accept_hours": 0.10937083333333333,
+    "false_accept_pct_of_skipped_hours": 3.0545670018323445,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.04993333333333334,
+     "lid_ctc_conflict": 0.048290277777777786,
+     "lid_models_disagree": 0.04457916666666667,
+     "lid_uncertain": 0.0062694444444444455,
+     "low_confidence_score": 0.00575,
+     "score_in_review_band": 0.002755555555555556,
+     "digits_need_verbalization": 0.0016416666666666667,
+     "speaking_rate_outlier": 0.0006111111111111112,
+     "agreement_near_chance": 0.00038888888888888887
+    },
+    "accepted_hours_not_skipped": 0.42595194444444445,
+    "skipped_text_is_specialist_pct_hours": 98.24532780844875,
+    "threshold": -1.5
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1402,
+    "hours_skip": 3.9232875,
+    "pct_seg_skip": 72.00821777092963,
+    "pct_hours_skip": 79.85696931797654,
+    "base_min": 77.66926237803412,
+    "cascade_min": 37.79307850469093,
+    "pct_time_saved": 51.34101014022336,
+    "t4_pct_saved": 58.925657897392014,
+    "skipped_status_pct_hours": {
+     "accepted": 93.71255753129373,
+     "review": 6.033545421622385,
+     "rejected": 0.2538970470838834
+    },
+    "skipped_status_n": {
+     "accepted": 1283,
+     "review": 110,
+     "rejected": 9
+    },
+    "false_accept_hours": 0.24667444444444445,
+    "false_accept_pct_of_skipped_hours": 6.287442468706269,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.1254472222222222,
+     "lid_ctc_conflict": 0.06604722222222223,
+     "lid_models_disagree": 0.06141944444444445,
+     "score_in_review_band": 0.04143138888888889,
+     "low_confidence_score": 0.00996111111111111,
+     "lid_uncertain": 0.0062694444444444455,
+     "speaking_rate_outlier": 0.002388888888888889,
+     "digits_need_verbalization": 0.0016416666666666667,
+     "agreement_near_chance": 0.00125
+    },
+    "accepted_hours_not_skipped": 0.22053555555555557,
+    "skipped_text_is_specialist_pct_hours": 98.08166124852067,
+    "threshold": -2.0
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1489,
+    "hours_skip": 4.064110555555556,
+    "pct_seg_skip": 76.47663071391885,
+    "pct_hours_skip": 82.72336705884149,
+    "base_min": 77.66926237803412,
+    "cascade_min": 36.41298281249651,
+    "pct_time_saved": 53.117897997709605,
+    "t4_pct_saved": 60.965046793837466,
+    "skipped_status_pct_hours": {
+     "accepted": 92.20889386894686,
+     "review": 6.822006564508648,
+     "rejected": 0.9690995665444905
+    },
+    "skipped_status_n": {
+     "accepted": 1324,
+     "review": 141,
+     "rejected": 24
+    },
+    "false_accept_hours": 0.3166391666666667,
+    "false_accept_pct_of_skipped_hours": 7.791106131053139,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.13962638888888884,
+     "lid_ctc_conflict": 0.07755972222222221,
+     "lid_models_disagree": 0.07105694444444444,
+     "score_in_review_band": 0.05530805555555556,
+     "low_confidence_score": 0.03938527777777778,
+     "lid_uncertain": 0.0062694444444444455,
+     "speaking_rate_outlier": 0.002805555555555556,
+     "agreement_near_chance": 0.0022500000000000003,
+     "digits_need_verbalization": 0.0016416666666666667
+    },
+    "accepted_hours_not_skipped": 0.1496772222222222,
+    "skipped_text_is_specialist_pct_hours": 97.68493147127039,
+    "threshold": -2.5
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1553,
+    "hours_skip": 4.172790833333333,
+    "pct_seg_skip": 79.76373908577298,
+    "pct_hours_skip": 84.9355112384279,
+    "base_min": 77.66926237803412,
+    "cascade_min": 35.36530784931536,
+    "pct_time_saved": 54.466790636964866,
+    "t4_pct_saved": 62.513212402265815,
+    "skipped_status_pct_hours": {
+     "accepted": 90.45100178424418,
+     "review": 7.8354967202539045,
+     "rejected": 1.7135014955019112
+    },
+    "skipped_status_n": {
+     "accepted": 1349,
+     "review": 163,
+     "rejected": 41
+    },
+    "false_accept_hours": 0.39845972222222226,
+    "false_accept_pct_of_skipped_hours": 9.548998215755816,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.15528611111111112,
+     "lid_ctc_conflict": 0.08723194444444443,
+     "score_in_review_band": 0.07991305555555556,
+     "lid_models_disagree": 0.07909027777777777,
+     "low_confidence_score": 0.07105638888888886,
+     "lid_uncertain": 0.008158333333333333,
+     "agreement_near_chance": 0.003276388888888889,
+     "speaking_rate_outlier": 0.002805555555555556,
+     "digits_need_verbalization": 0.0026416666666666667,
+     "code_mixed_latin": 0.0014722222222222222,
+     "implausible_speaking_rate": 0.00044444444444444447
+    },
+    "accepted_hours_not_skipped": 0.1228175,
+    "skipped_text_is_specialist_pct_hours": 97.37403963654221,
+    "threshold": -3.0
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1645,
+    "hours_skip": 4.320626388888889,
+    "pct_seg_skip": 84.4889573703133,
+    "pct_hours_skip": 87.94464565034804,
+    "base_min": 77.66926237803412,
+    "cascade_min": 33.93803272658586,
+    "pct_time_saved": 56.30442251221381,
+    "t4_pct_saved": 64.62231907793343,
+    "skipped_status_pct_hours": {
+     "accepted": 87.83720596068407,
+     "review": 7.919434264129012,
+     "rejected": 4.243359775186918
+    },
+    "skipped_status_n": {
+     "rejected": 88,
+     "accepted": 1375,
+     "review": 182
+    },
+    "false_accept_hours": 0.5255088888888889,
+    "false_accept_pct_of_skipped_hours": 12.16279403931593,
+    "false_accept_reasons_hours": {
+     "low_confidence_score": 0.18289527777777778,
+     "agreement_above_accept_threshold": 0.1568138888888889,
+     "lid_ctc_conflict": 0.09408638888888887,
+     "score_in_review_band": 0.08825888888888887,
+     "lid_models_disagree": 0.08436138888888886,
+     "lid_uncertain": 0.010491666666666667,
+     "speaking_rate_outlier": 0.0035027777777777783,
+     "agreement_near_chance": 0.003276388888888889,
+     "digits_need_verbalization": 0.0031194444444444447,
+     "code_mixed_latin": 0.0014722222222222222,
+     "verifier_unusable": 0.0008888888888888889,
+     "implausible_speaking_rate": 0.00044444444444444447,
+     "whisper_low_confidence": 0.00033055555555555556
+    },
+    "accepted_hours_not_skipped": 0.10203111111111111,
+    "skipped_text_is_specialist_pct_hours": 97.3016386834342,
+    "threshold": -4.0
+   }
+  ],
+  "ctc+lid+text": [
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1396,
+    "hours_skip": 4.231035555555556,
+    "pct_seg_skip": 71.7000513610683,
+    "pct_hours_skip": 86.12105958160544,
+    "base_min": 77.66926237803412,
+    "cascade_min": 34.85683531617839,
+    "pct_time_saved": 55.12145442231422,
+    "t4_pct_saved": 63.26459018287331,
+    "skipped_status_pct_hours": {
+     "accepted": 86.81892166141623,
+     "review": 5.61231791954268,
+     "rejected": 7.568760419041096
+    },
+    "skipped_status_n": {
+     "rejected": 77,
+     "accepted": 1239,
+     "review": 80
+    },
+    "false_accept_hours": 0.5576961111111112,
+    "false_accept_pct_of_skipped_hours": 13.181078338583779,
+    "false_accept_reasons_hours": {
+     "low_confidence_score": 0.3202369444444445,
+     "agreement_above_accept_threshold": 0.13472083333333332,
+     "score_in_review_band": 0.09481611111111111,
+     "speaking_rate_outlier": 0.0032222222222222227,
+     "digits_need_verbalization": 0.0031194444444444447,
+     "agreement_near_chance": 0.00125,
+     "whisper_low_confidence": 0.00033055555555555556
+    },
+    "accepted_hours_not_skipped": 0.22380916666666667,
+    "skipped_text_is_specialist_pct_hours": 96.78462614353408,
+    "threshold": null
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 250,
+    "hours_skip": 0.7985536111111111,
+    "pct_seg_skip": 12.840267077555213,
+    "pct_hours_skip": 16.254243723219204,
+    "base_min": 77.66926237803412,
+    "cascade_min": 70.07941404715538,
+    "pct_time_saved": 9.772010314630265,
+    "t4_pct_saved": 11.21563707447506,
+    "skipped_status_pct_hours": {
+     "accepted": 100.0,
+     "review": 0.0,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 250
+    },
+    "false_accept_hours": 0,
+    "false_accept_pct_of_skipped_hours": 0.0,
+    "false_accept_reasons_hours": {},
+    "accepted_hours_not_skipped": 3.098595,
+    "skipped_text_is_specialist_pct_hours": 99.46170037286163,
+    "threshold": -0.5
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 368,
+    "hours_skip": 1.1757466666666667,
+    "pct_seg_skip": 18.900873138161273,
+    "pct_hours_skip": 23.931859565660993,
+    "base_min": 77.66926237803412,
+    "cascade_min": 66.1780961777396,
+    "pct_time_saved": 14.794998495497968,
+    "t4_pct_saved": 16.98067524493686,
+    "skipped_status_pct_hours": {
+     "accepted": 100.0,
+     "review": 0.0,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 368
+    },
+    "false_accept_hours": 0,
+    "false_accept_pct_of_skipped_hours": 0.0,
+    "false_accept_reasons_hours": {},
+    "accepted_hours_not_skipped": 2.7214019444444446,
+    "skipped_text_is_specialist_pct_hours": 99.33670991105414,
+    "threshold": -0.6
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 469,
+    "hours_skip": 1.5092322222222223,
+    "pct_seg_skip": 24.08834103749358,
+    "pct_hours_skip": 30.719826488296246,
+    "base_min": 77.66926237803412,
+    "cascade_min": 62.62883455525556,
+    "pct_time_saved": 19.364710520325723,
+    "t4_pct_saved": 22.22547441677152,
+    "skipped_status_pct_hours": {
+     "accepted": 100.0,
+     "review": 0.0,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 469
+    },
+    "false_accept_hours": 0,
+    "false_accept_pct_of_skipped_hours": 0.0,
+    "false_accept_reasons_hours": {},
+    "accepted_hours_not_skipped": 2.387916388888889,
+    "skipped_text_is_specialist_pct_hours": 99.48327295188355,
+    "threshold": -0.7
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 590,
+    "hours_skip": 1.9094530555555558,
+    "pct_seg_skip": 30.303030303030305,
+    "pct_hours_skip": 38.866163662901734,
+    "base_min": 77.66926237803412,
+    "cascade_min": 58.41071563036601,
+    "pct_time_saved": 24.795583423893408,
+    "t4_pct_saved": 28.458654440417497,
+    "skipped_status_pct_hours": {
+     "accepted": 99.76418494475801,
+     "review": 0.2358150552419679,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 589,
+     "review": 1
+    },
+    "false_accept_hours": 0.004502777777777778,
+    "false_accept_pct_of_skipped_hours": 0.2358150552419679,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.004502777777777778
+    },
+    "accepted_hours_not_skipped": 1.9921983333333333,
+    "skipped_text_is_specialist_pct_hours": 99.59157879852447,
+    "threshold": -0.8
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 714,
+    "hours_skip": 2.2894366666666666,
+    "pct_seg_skip": 36.67180277349769,
+    "pct_hours_skip": 46.600580162797264,
+    "base_min": 77.66926237803412,
+    "cascade_min": 54.221335733458766,
+    "pct_time_saved": 30.18945452378434,
+    "t4_pct_saved": 34.649366354864064,
+    "skipped_status_pct_hours": {
+     "accepted": 99.80332376766144,
+     "review": 0.19667623233857143,
+     "rejected": 0.0
+    },
+    "skipped_status_n": {
+     "accepted": 713,
+     "review": 1
+    },
+    "false_accept_hours": 0.004502777777777778,
+    "false_accept_pct_of_skipped_hours": 0.19667623233857143,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.004502777777777778
+    },
+    "accepted_hours_not_skipped": 1.6122147222222223,
+    "skipped_text_is_specialist_pct_hours": 99.57959090373032,
+    "threshold": -0.9
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 800,
+    "hours_skip": 2.5449408333333334,
+    "pct_seg_skip": 41.088854648176685,
+    "pct_hours_skip": 51.80126667840827,
+    "base_min": 77.66926237803412,
+    "cascade_min": 51.65598546345384,
+    "pct_time_saved": 33.4923702351745,
+    "t4_pct_saved": 38.44022439878899,
+    "skipped_status_pct_hours": {
+     "accepted": 99.64188209134309,
+     "review": 0.3002689322508808,
+     "rejected": 0.0578489764060221
+    },
+    "skipped_status_n": {
+     "accepted": 797,
+     "rejected": 1,
+     "review": 2
+    },
+    "false_accept_hours": 0.00911388888888889,
+    "false_accept_pct_of_skipped_hours": 0.3581179086569029,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.007641666666666667,
+     "low_confidence_score": 0.0014722222222222222
+    },
+    "accepted_hours_not_skipped": 1.3613216666666668,
+    "skipped_text_is_specialist_pct_hours": 99.25041915949366,
+    "threshold": -1.0
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 869,
+    "hours_skip": 2.763271388888889,
+    "pct_seg_skip": 44.632768361581924,
+    "pct_hours_skip": 56.24529900491423,
+    "base_min": 77.66926237803412,
+    "cascade_min": 49.33325982526043,
+    "pct_time_saved": 36.482904156931305,
+    "t4_pct_saved": 41.87255224591735,
+    "skipped_status_pct_hours": {
+     "accepted": 99.6329833288382,
+     "review": 0.2996649402172968,
+     "rejected": 0.06735173094451152
+    },
+    "skipped_status_n": {
+     "accepted": 864,
+     "review": 3,
+     "rejected": 2
+    },
+    "false_accept_hours": 0.010141666666666667,
+    "false_accept_pct_of_skipped_hours": 0.3670166711618083,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.007641666666666667,
+     "low_confidence_score": 0.0018611111111111111,
+     "score_in_review_band": 0.0006388888888888888
+    },
+    "accepted_hours_not_skipped": 1.144018888888889,
+    "skipped_text_is_specialist_pct_hours": 99.15986255019587,
+    "threshold": -1.1
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 972,
+    "hours_skip": 3.057858611111111,
+    "pct_seg_skip": 49.92295839753467,
+    "pct_hours_skip": 62.24150569801738,
+    "base_min": 77.66926237803412,
+    "cascade_min": 46.3267423853979,
+    "pct_time_saved": 40.35382728380371,
+    "t4_pct_saved": 46.315329886992295,
+    "skipped_status_pct_hours": {
+     "accepted": 99.44033092875179,
+     "review": 0.49880585460540605,
+     "rejected": 0.060863216642801324
+    },
+    "skipped_status_n": {
+     "accepted": 963,
+     "review": 7,
+     "rejected": 2
+    },
+    "false_accept_hours": 0.01711388888888889,
+    "false_accept_pct_of_skipped_hours": 0.5596690712482074,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.01361388888888889,
+     "low_confidence_score": 0.0018611111111111111,
+     "score_in_review_band": 0.0006388888888888888,
+     "speaking_rate_outlier": 0.0006111111111111112,
+     "agreement_near_chance": 0.00038888888888888887
+    },
+    "accepted_hours_not_skipped": 0.8564038888888889,
+    "skipped_text_is_specialist_pct_hours": 98.91858781712803,
+    "threshold": -1.25
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1097,
+    "hours_skip": 3.404382222222222,
+    "pct_seg_skip": 56.34309193631228,
+    "pct_hours_skip": 69.29485709794777,
+    "base_min": 77.66926237803412,
+    "cascade_min": 43.06612978107788,
+    "pct_time_saved": 44.55190063288467,
+    "t4_pct_saved": 51.1335879095842,
+    "skipped_status_pct_hours": {
+     "accepted": 98.45509578504047,
+     "review": 1.4902361139759734,
+     "rejected": 0.0546681009835689
+    },
+    "skipped_status_n": {
+     "accepted": 1078,
+     "review": 17,
+     "rejected": 2
+    },
+    "false_accept_hours": 0.052594444444444444,
+    "false_accept_pct_of_skipped_hours": 1.5449042149595424,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.04596111111111112,
+     "score_in_review_band": 0.0021305555555555557,
+     "low_confidence_score": 0.0018611111111111111,
+     "digits_need_verbalization": 0.0016416666666666667,
+     "speaking_rate_outlier": 0.0006111111111111112,
+     "agreement_near_chance": 0.00038888888888888887
+    },
+    "accepted_hours_not_skipped": 0.5453608333333333,
+    "skipped_text_is_specialist_pct_hours": 98.45252556835243,
+    "threshold": -1.5
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1220,
+    "hours_skip": 3.687717777777778,
+    "pct_seg_skip": 62.66050333846944,
+    "pct_hours_skip": 75.06204055485524,
+    "base_min": 77.66926237803412,
+    "cascade_min": 40.17776696811758,
+    "pct_time_saved": 48.27069842306063,
+    "t4_pct_saved": 55.40176661847573,
+    "skipped_status_pct_hours": {
+     "accepted": 95.74192379146874,
+     "review": 4.1488547870317865,
+     "rejected": 0.10922142149947604
+    },
+    "skipped_status_n": {
+     "accepted": 1168,
+     "review": 47,
+     "rejected": 5
+    },
+    "false_accept_hours": 0.15702583333333334,
+    "false_accept_pct_of_skipped_hours": 4.2580762085312625,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.10753611111111108,
+     "score_in_review_band": 0.04018138888888889,
+     "low_confidence_score": 0.004027777777777778,
+     "speaking_rate_outlier": 0.002388888888888889,
+     "digits_need_verbalization": 0.0016416666666666667,
+     "agreement_near_chance": 0.00125
+    },
+    "accepted_hours_not_skipped": 0.36645666666666665,
+    "skipped_text_is_specialist_pct_hours": 98.30435626250019,
+    "threshold": -2.0
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1269,
+    "hours_skip": 3.7949322222222226,
+    "pct_seg_skip": 65.17719568567026,
+    "pct_hours_skip": 77.24434827521576,
+    "base_min": 77.66926237803412,
+    "cascade_min": 39.10970955525552,
+    "pct_time_saved": 49.645833682699866,
+    "t4_pct_saved": 56.98005169021138,
+    "skipped_status_pct_hours": {
+     "accepted": 94.67883191589719,
+     "review": 4.585340273973564,
+     "rejected": 0.7358278101292395
+    },
+    "skipped_status_n": {
+     "accepted": 1197,
+     "review": 58,
+     "rejected": 14
+    },
+    "false_accept_hours": 0.20193472222222222,
+    "false_accept_pct_of_skipped_hours": 5.321168084102805,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.11906111111111109,
+     "score_in_review_band": 0.04925222222222223,
+     "low_confidence_score": 0.02792416666666667,
+     "speaking_rate_outlier": 0.002805555555555556,
+     "digits_need_verbalization": 0.0016416666666666667,
+     "agreement_near_chance": 0.00125
+    },
+    "accepted_hours_not_skipped": 0.3041511111111111,
+    "skipped_text_is_specialist_pct_hours": 97.9520934204944,
+    "threshold": -2.5
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1299,
+    "hours_skip": 3.8773916666666666,
+    "pct_seg_skip": 66.71802773497689,
+    "pct_hours_skip": 78.92277773647176,
+    "base_min": 77.66926237803412,
+    "cascade_min": 38.358820674548596,
+    "pct_time_saved": 50.612611089510004,
+    "t4_pct_saved": 58.089651882748115,
+    "skipped_status_pct_hours": {
+     "accepted": 93.0434405718048,
+     "review": 5.541604787296156,
+     "rejected": 1.414954640899058
+    },
+    "skipped_status_n": {
+     "accepted": 1210,
+     "review": 67,
+     "rejected": 22
+    },
+    "false_accept_hours": 0.26973305555555555,
+    "false_accept_pct_of_skipped_hours": 6.956559428195215,
+    "false_accept_reasons_hours": {
+     "agreement_above_accept_threshold": 0.13472083333333332,
+     "score_in_review_band": 0.07345166666666668,
+     "low_confidence_score": 0.05486333333333333,
+     "speaking_rate_outlier": 0.002805555555555556,
+     "digits_need_verbalization": 0.0026416666666666667,
+     "agreement_near_chance": 0.00125
+    },
+    "accepted_hours_not_skipped": 0.28949,
+    "skipped_text_is_specialist_pct_hours": 97.87657940153066,
+    "threshold": -3.0
+   },
+   {
+    "n": 1947,
+    "hours": 4.912893055555555,
+    "n_skip": 1344,
+    "hours_skip": 3.9951025,
+    "pct_seg_skip": 69.02927580893683,
+    "pct_hours_skip": 81.31873531181984,
+    "base_min": 77.66926237803412,
+    "cascade_min": 37.2255039587901,
+    "pct_time_saved": 52.07176839454837,
+    "t4_pct_saved": 59.76437164265032,
+    "skipped_status_pct_hours": {
+     "accepted": 90.645741323978,
+     "review": 5.6062460920033415,
+     "rejected": 3.748012584018669
+    },
+    "skipped_status_n": {
+     "rejected": 44,
+     "accepted": 1224,
+     "review": 76
+    },
+    "false_accept_hours": 0.3737122222222222,
+    "false_accept_pct_of_skipped_hours": 9.35425867602201,
+    "false_accept_reasons_hours": {
+     "low_confidence_score": 0.14973694444444444,
+     "agreement_above_accept_threshold": 0.13472083333333332,
+     "score_in_review_band": 0.08133222222222222,
+     "speaking_rate_outlier": 0.0032222222222222227,
+     "digits_need_verbalization": 0.0031194444444444447,
+     "agreement_near_chance": 0.00125,
+     "whisper_low_confidence": 0.00033055555555555556
+    },
+    "accepted_hours_not_skipped": 0.2757583333333333,
+    "skipped_text_is_specialist_pct_hours": 97.82386337049203,
+    "threshold": -4.0
+   }
+  ]
+ },
+ "recommend": {
+  "ctc@<=1.0%": {
+   "n": 1947,
+   "hours": 4.912893055555555,
+   "n_skip": 761,
+   "hours_skip": 2.3615383333333333,
+   "pct_seg_skip": 39.08577298407807,
+   "pct_hours_skip": 48.06818114355001,
+   "base_min": 77.66926237803412,
+   "cascade_min": 53.59845675702282,
+   "pct_time_saved": 30.99141781964295,
+   "t4_pct_saved": 35.569804318374366,
+   "skipped_status_pct_hours": {
+    "accepted": 99.00923809315444,
+    "review": 0.9907619068455613,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 748,
+    "review": 13
+   },
+   "false_accept_hours": 0.023397222222222222,
+   "false_accept_pct_of_skipped_hours": 0.9907619068455613,
+   "false_accept_reasons_hours": {
+    "lid_ctc_conflict": 0.018894444444444446,
+    "lid_models_disagree": 0.018894444444444446,
+    "agreement_above_accept_threshold": 0.004502777777777778,
+    "lid_uncertain": 0.0022222222222222222
+   },
+   "accepted_hours_not_skipped": 1.5590075,
+   "skipped_text_is_specialist_pct_hours": 99.52746197217492,
+   "threshold": -0.9
+  },
+  "ctc@<=2.0%": {
+   "n": 1947,
+   "hours": 4.912893055555555,
+   "n_skip": 1069,
+   "hours_skip": 3.2029791666666663,
+   "pct_seg_skip": 54.90498202362609,
+   "pct_hours_skip": 65.19537735601025,
+   "base_min": 77.66926237803412,
+   "cascade_min": 44.91165345559921,
+   "pct_time_saved": 42.17576930626187,
+   "t4_pct_saved": 48.4064288355917,
+   "skipped_status_pct_hours": {
+    "accepted": 98.11516621894981,
+    "review": 1.8267281545609664,
+    "rejected": 0.0581056264892277
+   },
+   "skipped_status_n": {
+    "accepted": 1032,
+    "review": 35,
+    "rejected": 2
+   },
+   "false_accept_hours": 0.06037083333333333,
+   "false_accept_pct_of_skipped_hours": 1.8848337810501945,
+   "false_accept_reasons_hours": {
+    "lid_ctc_conflict": 0.03928472222222222,
+    "lid_models_disagree": 0.035573611111111104,
+    "agreement_above_accept_threshold": 0.01758611111111111,
+    "lid_uncertain": 0.005861111111111111,
+    "low_confidence_score": 0.0018611111111111111,
+    "score_in_review_band": 0.0006388888888888888,
+    "speaking_rate_outlier": 0.0006111111111111112,
+    "agreement_near_chance": 0.00038888888888888887
+   },
+   "accepted_hours_not_skipped": 0.7545402777777778,
+   "skipped_text_is_specialist_pct_hours": 98.7594188570103,
+   "threshold": -1.25
+  },
+  "ctc+lid+text@<=1.0%": {
+   "n": 1947,
+   "hours": 4.912893055555555,
+   "n_skip": 972,
+   "hours_skip": 3.057858611111111,
+   "pct_seg_skip": 49.92295839753467,
+   "pct_hours_skip": 62.24150569801738,
+   "base_min": 77.66926237803412,
+   "cascade_min": 46.3267423853979,
+   "pct_time_saved": 40.35382728380371,
+   "t4_pct_saved": 46.315329886992295,
+   "skipped_status_pct_hours": {
+    "accepted": 99.44033092875179,
+    "review": 0.49880585460540605,
+    "rejected": 0.060863216642801324
+   },
+   "skipped_status_n": {
+    "accepted": 963,
+    "review": 7,
+    "rejected": 2
+   },
+   "false_accept_hours": 0.01711388888888889,
+   "false_accept_pct_of_skipped_hours": 0.5596690712482074,
+   "false_accept_reasons_hours": {
+    "agreement_above_accept_threshold": 0.01361388888888889,
+    "low_confidence_score": 0.0018611111111111111,
+    "score_in_review_band": 0.0006388888888888888,
+    "speaking_rate_outlier": 0.0006111111111111112,
+    "agreement_near_chance": 0.00038888888888888887
+   },
+   "accepted_hours_not_skipped": 0.8564038888888889,
+   "skipped_text_is_specialist_pct_hours": 98.91858781712803,
+   "threshold": -1.25
+  },
+  "ctc+lid+text@<=2.0%": {
+   "n": 1947,
+   "hours": 4.912893055555555,
+   "n_skip": 1097,
+   "hours_skip": 3.404382222222222,
+   "pct_seg_skip": 56.34309193631228,
+   "pct_hours_skip": 69.29485709794777,
+   "base_min": 77.66926237803412,
+   "cascade_min": 43.06612978107788,
+   "pct_time_saved": 44.55190063288467,
+   "t4_pct_saved": 51.1335879095842,
+   "skipped_status_pct_hours": {
+    "accepted": 98.45509578504047,
+    "review": 1.4902361139759734,
+    "rejected": 0.0546681009835689
+   },
+   "skipped_status_n": {
+    "accepted": 1078,
+    "review": 17,
+    "rejected": 2
+   },
+   "false_accept_hours": 0.052594444444444444,
+   "false_accept_pct_of_skipped_hours": 1.5449042149595424,
+   "false_accept_reasons_hours": {
+    "agreement_above_accept_threshold": 0.04596111111111112,
+    "score_in_review_band": 0.0021305555555555557,
+    "low_confidence_score": 0.0018611111111111111,
+    "digits_need_verbalization": 0.0016416666666666667,
+    "speaking_rate_outlier": 0.0006111111111111112,
+    "agreement_near_chance": 0.00038888888888888887
+   },
+   "accepted_hours_not_skipped": 0.5453608333333333,
+   "skipped_text_is_specialist_pct_hours": 98.45252556835243,
+   "threshold": -1.5
+  }
+ },
+ "per_language_gate": {
+  "kind": "ctc+lid+text",
+  "threshold": -1.5
+ },
+ "per_language": {
+  "as": {
+   "n": 13,
+   "hours": 0.007322222222222222,
+   "n_skip": 0,
+   "hours_skip": 0.0,
+   "pct_seg_skip": 0.0,
+   "pct_hours_skip": 0.0,
+   "base_min": 0.10457274016191678,
+   "cascade_min": 0.10457274016191678,
+   "pct_time_saved": 0.0,
+   "t4_pct_saved": 0.0,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {},
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.00036111111111111115,
+   "skipped_text_is_specialist_pct_hours": 0.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 95.06828528072838
+  },
+  "bn": {
+   "n": 249,
+   "hours": 0.7945255555555555,
+   "n_skip": 146,
+   "hours_skip": 0.39803472222222225,
+   "pct_seg_skip": 58.63453815261044,
+   "pct_hours_skip": 50.097157912548795,
+   "base_min": 11.347062674628589,
+   "cascade_min": 7.935336484152384,
+   "pct_time_saved": 30.067042796058907,
+   "t4_pct_saved": 35.06801053878424,
+   "skipped_status_pct_hours": {
+    "accepted": 96.6132212083675,
+    "review": 3.3867787916324996,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 143,
+    "review": 3
+   },
+   "false_accept_hours": 0.013480555555555555,
+   "false_accept_pct_of_skipped_hours": 3.3867787916324996,
+   "false_accept_reasons_hours": {
+    "agreement_above_accept_threshold": 0.012841666666666666,
+    "score_in_review_band": 0.0006388888888888888
+   },
+   "accepted_hours_not_skipped": 0.03798055555555555,
+   "skipped_text_is_specialist_pct_hours": 97.73365668126384,
+   "small_n": false,
+   "base_nonaccepted_pct_hours": 46.81924083275414
+  },
+  "en": {
+   "n": 11,
+   "hours": 0.004247777777777778,
+   "n_skip": 2,
+   "hours_skip": 0.0007638888888888888,
+   "pct_seg_skip": 18.181818181818183,
+   "pct_hours_skip": 17.983259220507453,
+   "base_min": 0.0848572480538607,
+   "cascade_min": 0.07895089066554456,
+   "pct_time_saved": 6.960345195930994,
+   "t4_pct_saved": 6.960345195930994,
+   "skipped_status_pct_hours": {
+    "accepted": 100.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 2
+   },
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.002436666666666667,
+   "skipped_text_is_specialist_pct_hours": 100.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 24.65341354956841
+  },
+  "gu": {
+   "n": 403,
+   "hours": 0.7637786111111111,
+   "n_skip": 157,
+   "hours_skip": 0.3776183333333333,
+   "pct_seg_skip": 38.95781637717121,
+   "pct_hours_skip": 49.44081018241542,
+   "base_min": 10.9079484092347,
+   "cascade_min": 7.671219837806133,
+   "pct_time_saved": 29.673119545453154,
+   "t4_pct_saved": 34.60856712769078,
+   "skipped_status_pct_hours": {
+    "accepted": 95.50545597921477,
+    "review": 4.494544020785244,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 152,
+    "review": 5
+   },
+   "false_accept_hours": 0.016972222222222222,
+   "false_accept_pct_of_skipped_hours": 4.494544020785244,
+   "false_accept_reasons_hours": {
+    "agreement_above_accept_threshold": 0.016972222222222222
+   },
+   "accepted_hours_not_skipped": 0.09966944444444445,
+   "skipped_text_is_specialist_pct_hours": 96.1527880149416,
+   "small_n": false,
+   "base_nonaccepted_pct_hours": 39.731808555635126
+  },
+  "hi": {
+   "n": 334,
+   "hours": 0.9675819444444445,
+   "n_skip": 181,
+   "hours_skip": 0.7014205555555556,
+   "pct_seg_skip": 54.191616766467064,
+   "pct_hours_skip": 72.4921087648333,
+   "base_min": 21.29988119576291,
+   "cascade_min": 9.864350194290171,
+   "pct_time_saved": 53.688238428989735,
+   "t4_pct_saved": 59.161806300020324,
+   "skipped_status_pct_hours": {
+    "accepted": 100.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 181
+   },
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.23557111111111112,
+   "skipped_text_is_specialist_pct_hours": 99.22102526856213,
+   "small_n": false,
+   "base_nonaccepted_pct_hours": 3.1615180454138967
+  },
+  "kn": {
+   "n": 459,
+   "hours": 1.7363155555555556,
+   "n_skip": 390,
+   "hours_skip": 1.5761469444444445,
+   "pct_seg_skip": 84.9673202614379,
+   "pct_hours_skip": 90.77537429192337,
+   "base_min": 24.797291029921848,
+   "cascade_min": 11.287460077540866,
+   "pct_time_saved": 54.48107592107234,
+   "t4_pct_saved": 63.5427620043464,
+   "skipped_status_pct_hours": {
+    "accepted": 99.08003501506575,
+    "review": 0.9199649849342517,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 385,
+    "review": 5
+   },
+   "false_accept_hours": 0.0145,
+   "false_accept_pct_of_skipped_hours": 0.9199649849342517,
+   "false_accept_reasons_hours": {
+    "agreement_above_accept_threshold": 0.012247222222222222,
+    "digits_need_verbalization": 0.0016416666666666667,
+    "speaking_rate_outlier": 0.0006111111111111112
+   },
+   "accepted_hours_not_skipped": 0.1061,
+   "skipped_text_is_specialist_pct_hours": 98.9231827475195,
+   "small_n": false,
+   "base_nonaccepted_pct_hours": 3.9490869555201176
+  },
+  "ml": {
+   "n": 12,
+   "hours": 0.00509861111111111,
+   "n_skip": 0,
+   "hours_skip": 0.0,
+   "pct_seg_skip": 0.0,
+   "pct_hours_skip": 0.0,
+   "base_min": 0.072816109471623,
+   "cascade_min": 0.072816109471623,
+   "pct_time_saved": 0.0,
+   "t4_pct_saved": 0.0,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {},
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.0013819444444444445,
+   "skipped_text_is_specialist_pct_hours": 0.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 72.89566875510761
+  },
+  "mr": {
+   "n": 17,
+   "hours": 0.010078888888888889,
+   "n_skip": 0,
+   "hours_skip": 0.0,
+   "pct_seg_skip": 0.0,
+   "pct_hours_skip": 0.0,
+   "base_min": 0.14394223459920283,
+   "cascade_min": 0.14394223459920283,
+   "pct_time_saved": 0.0,
+   "t4_pct_saved": 0.0,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {},
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.003203611111111111,
+   "skipped_text_is_specialist_pct_hours": 0.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 68.2146400617352
+  },
+  "ne": {
+   "n": 5,
+   "hours": 0.0036861111111111114,
+   "n_skip": 0,
+   "hours_skip": 0.0,
+   "pct_seg_skip": 0.0,
+   "pct_hours_skip": 0.0,
+   "base_min": 0.052643409026882984,
+   "cascade_min": 0.052643409026882984,
+   "pct_time_saved": 0.0,
+   "t4_pct_saved": 0.0,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {},
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.0016055555555555556,
+   "skipped_text_is_specialist_pct_hours": 0.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 56.44310474755086
+  },
+  "pa": {
+   "n": 7,
+   "hours": 0.004261111111111111,
+   "n_skip": 2,
+   "hours_skip": 0.0012777777777777779,
+   "pct_seg_skip": 28.571428571428573,
+   "pct_hours_skip": 29.986962190352024,
+   "base_min": 0.06085530478314882,
+   "cascade_min": 0.04990292383076787,
+   "pct_time_saved": 17.997413687119888,
+   "t4_pct_saved": 20.99087353324641,
+   "skipped_status_pct_hours": {
+    "accepted": 100.00000000000001,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "accepted": 2
+   },
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.0008333333333333334,
+   "skipped_text_is_specialist_pct_hours": 100.00000000000001,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 50.456323337679265
+  },
+  "sd": {
+   "n": 13,
+   "hours": 0.010748611111111112,
+   "n_skip": 0,
+   "hours_skip": 0.0,
+   "pct_seg_skip": 0.0,
+   "pct_hours_skip": 0.0,
+   "base_min": 0.15350691125058305,
+   "cascade_min": 0.15350691125058305,
+   "pct_time_saved": 0.0,
+   "t4_pct_saved": 0.0,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {},
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.0,
+   "skipped_text_is_specialist_pct_hours": 0.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 100.00000000000001
+  },
+  "ta": {
+   "n": 364,
+   "hours": 0.5590527777777778,
+   "n_skip": 218,
+   "hours_skip": 0.3487311111111111,
+   "pct_seg_skip": 59.89010989010989,
+   "pct_hours_skip": 62.37892466920733,
+   "base_min": 7.984144579759933,
+   "cascade_min": 4.99502077023613,
+   "pct_time_saved": 37.43824751246776,
+   "t4_pct_saved": 43.66524726844509,
+   "skipped_status_pct_hours": {
+    "accepted": 97.92023781455308,
+    "review": 1.5460813488902623,
+    "rejected": 0.5336808365566594
+   },
+   "skipped_status_n": {
+    "accepted": 213,
+    "review": 3,
+    "rejected": 2
+   },
+   "false_accept_hours": 0.007252777777777777,
+   "false_accept_pct_of_skipped_hours": 2.0797621854469215,
+   "false_accept_reasons_hours": {
+    "agreement_above_accept_threshold": 0.0039,
+    "low_confidence_score": 0.0018611111111111111,
+    "score_in_review_band": 0.0014916666666666667
+   },
+   "accepted_hours_not_skipped": 0.05403694444444444,
+   "skipped_text_is_specialist_pct_hours": 98.07954552695806,
+   "small_n": false,
+   "base_nonaccepted_pct_hours": 29.252604852453807
+  },
+  "te": {
+   "n": 55,
+   "hours": 0.03875916666666668,
+   "n_skip": 1,
+   "hours_skip": 0.00038888888888888887,
+   "pct_seg_skip": 1.8181818181818181,
+   "pct_hours_skip": 1.003346878516193,
+   "base_min": 0.5535412804633053,
+   "cascade_min": 0.550207947129972,
+   "pct_time_saved": 0.6021833332002569,
+   "t4_pct_saved": 0.702342814961332,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 100.00000000000001,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {
+    "review": 1
+   },
+   "false_accept_hours": 0.00038888888888888887,
+   "false_accept_pct_of_skipped_hours": 100.00000000000001,
+   "false_accept_reasons_hours": {
+    "agreement_near_chance": 0.00038888888888888887
+   },
+   "accepted_hours_not_skipped": 0.0,
+   "skipped_text_is_specialist_pct_hours": 100.00000000000001,
+   "small_n": false,
+   "base_nonaccepted_pct_hours": 100.0
+  },
+  "ur": {
+   "n": 5,
+   "hours": 0.00743611111111111,
+   "n_skip": 0,
+   "hours_skip": 0.0,
+   "pct_seg_skip": 0.0,
+   "pct_hours_skip": 0.0,
+   "base_min": 0.10619925091557329,
+   "cascade_min": 0.10619925091557329,
+   "pct_time_saved": 0.0,
+   "t4_pct_saved": 0.0,
+   "skipped_status_pct_hours": {
+    "accepted": 0.0,
+    "review": 0.0,
+    "rejected": 0.0
+   },
+   "skipped_status_n": {},
+   "false_accept_hours": 0,
+   "false_accept_pct_of_skipped_hours": 0.0,
+   "false_accept_reasons_hours": {},
+   "accepted_hours_not_skipped": 0.0021805555555555554,
+   "skipped_text_is_specialist_pct_hours": 0.0,
+   "small_n": true,
+   "base_nonaccepted_pct_hours": 70.67612999626448
+  }
+ },
+ "recommend_bootstrap_ci_nonaccepted_pct": [
+  0.6666466298333122,
+  2.765435356694851,
+  65
+ ],
+ "nonaccepted_skipped_segments": [
+  {
+   "id": "audio_008__00111850-00114150",
+   "lang": "bn",
+   "dur": 2.3,
+   "status": "review",
+   "ctc": -1.0401,
+   "reasons": [
+    "score_in_review_band"
+   ],
+   "text_source": "mms"
+  },
+  {
+   "id": "audio_010__00167050-00173050",
+   "lang": "gu",
+   "dur": 6.0,
+   "status": "review",
+   "ctc": -1.2425,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_010__00799180-00808180",
+   "lang": "gu",
+   "dur": 9.0,
+   "status": "review",
+   "ctc": -1.4249,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_011__00338280-00339780",
+   "lang": "ta",
+   "dur": 1.5,
+   "status": "review",
+   "ctc": -1.3001,
+   "reasons": [
+    "score_in_review_band"
+   ],
+   "text_source": "mms"
+  },
+  {
+   "id": "audio_011__00416450-00421750",
+   "lang": "ta",
+   "dur": 5.3,
+   "status": "rejected",
+   "ctc": -0.9531,
+   "reasons": [
+    "low_confidence_score"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_011__00573650-00575050",
+   "lang": "te",
+   "dur": 1.4,
+   "status": "review",
+   "ctc": -1.2172,
+   "reasons": [
+    "agreement_near_chance"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_011__00597680-00601550",
+   "lang": "ta",
+   "dur": 3.87,
+   "status": "review",
+   "ctc": -1.4327,
+   "reasons": [
+    "score_in_review_band"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_017__00212900-00229110",
+   "lang": "kn",
+   "dur": 16.21,
+   "status": "review",
+   "ctc": -0.7839,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_017__01205350-01226550",
+   "lang": "kn",
+   "dur": 21.2,
+   "status": "review",
+   "ctc": -1.2507,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_022__00615850-00629890",
+   "lang": "ta",
+   "dur": 14.04,
+   "status": "review",
+   "ctc": -1.4911,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_023__00610350-00612550",
+   "lang": "kn",
+   "dur": 2.2,
+   "status": "review",
+   "ctc": -1.2339,
+   "reasons": [
+    "speaking_rate_outlier"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_029__00037830-00044510",
+   "lang": "kn",
+   "dur": 6.68,
+   "status": "review",
+   "ctc": -1.3344,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_029__00373230-00379140",
+   "lang": "kn",
+   "dur": 5.91,
+   "status": "review",
+   "ctc": -1.334,
+   "reasons": [
+    "digits_need_verbalization"
+   ],
+   "text_source": "mms"
+  },
+  {
+   "id": "audio_042_ch1__00271250-00297160",
+   "lang": "bn",
+   "dur": 25.91,
+   "status": "review",
+   "ctc": -1.4179,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_043_ch1__00452950-00473270",
+   "lang": "bn",
+   "dur": 20.32,
+   "status": "review",
+   "ctc": -1.431,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_068__00139550-00150850",
+   "lang": "gu",
+   "dur": 11.3,
+   "status": "review",
+   "ctc": -0.9148,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_068__00542050-00557550",
+   "lang": "gu",
+   "dur": 15.5,
+   "status": "review",
+   "ctc": -1.1593,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_070__00003550-00004950",
+   "lang": "ta",
+   "dur": 1.4,
+   "status": "rejected",
+   "ctc": -1.0258,
+   "reasons": [
+    "low_confidence_score"
+   ],
+   "text_source": "indicconformer"
+  },
+  {
+   "id": "audio_077__00132550-00151850",
+   "lang": "gu",
+   "dur": 19.3,
+   "status": "review",
+   "ctc": -1.4528,
+   "reasons": [
+    "agreement_above_accept_threshold"
+   ],
+   "text_source": "indicconformer"
+  }
+ ]
+}

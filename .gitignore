@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/raw/
+data/work/
+data/output/
+data/models/
+*.tmp
+models/
+data/bench/

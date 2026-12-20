@@ -1,0 +1,52 @@
+{
+ "audio_024.natural": {
+  "minutes": 15.42,
+  "changes": 155,
+  "overlap_share": 0.0033
+ },
+ "audio_024.fast": {
+  "minutes": 13.23,
+  "changes": 319,
+  "overlap_share": 0.0239
+ },
+ "audio_034.natural": {
+  "minutes": 4.94,
+  "changes": 13,
+  "overlap_share": 0.0007
+ },
+ "audio_034.fast": {
+  "minutes": 4.27,
+  "changes": 87,
+  "overlap_share": 0.0195
+ },
+ "audio_038.natural": {
+  "minutes": 15.17,
+  "changes": 6,
+  "overlap_share": 0.0
+ },
+ "audio_038.fast": {
+  "minutes": 12.11,
+  "changes": 261,
+  "overlap_share": 0.0198
+ },
+ "audio_042.natural": {
+  "minutes": 16.49,
+  "changes": 49,
+  "overlap_share": 0.001
+ },
+ "audio_042.fast": {
+  "minutes": 11.16,
+  "changes": 249,
+  "overlap_share": 0.0226
+ },
+ "audio_043.natural": {
+  "minutes": 15.07,
+  "changes": 1,
+  "overlap_share": 0.0
+ },
+ "audio_043.fast": {
+  "minutes": 11.79,
+  "changes": 301,
+  "overlap_share": 0.0262
+ }
+}

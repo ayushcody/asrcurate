@@ -1,0 +1,96 @@
+{
+ "bn": {
+  "n": 39,
+  "writer (IndicConformer)": 0.1073,
+  "MBR selection (all)": 0.1943,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.1128,
+  "ROVER writer+MMS+Qwen (hi only)": 0.1073,
+  "oracle best of hypotheses": 0.1033
+ },
+ "gu": {
+  "n": 33,
+  "writer (IndicConformer)": 0.1208,
+  "MBR selection (all)": 0.1834,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.1325,
+  "ROVER writer+MMS+Qwen (hi only)": 0.1208,
+  "oracle best of hypotheses": 0.1179
+ },
+ "hi": {
+  "n": 44,
+  "writer (IndicConformer)": 0.0933,
+  "MBR selection (all)": 0.1061,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.0906,
+  "ROVER writer+MMS+Qwen (hi only)": 0.0915,
+  "oracle best of hypotheses": 0.0778
+ },
+ "kn": {
+  "n": 43,
+  "writer (IndicConformer)": 0.1366,
+  "MBR selection (all)": 0.2159,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.1454,
+  "ROVER writer+MMS+Qwen (hi only)": 0.1366,
+  "oracle best of hypotheses": 0.1233
+ },
+ "mr": {
+  "n": 36,
+  "writer (IndicConformer)": 0.1447,
+  "MBR selection (all)": 0.2486,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.1671,
+  "ROVER writer+MMS+Qwen (hi only)": 0.1447,
+  "oracle best of hypotheses": 0.1433
+ },
+ "ta": {
+  "n": 37,
+  "writer (IndicConformer)": 0.2649,
+  "MBR selection (all)": 0.3226,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.2835,
+  "ROVER writer+MMS+Qwen (hi only)": 0.2649,
+  "oracle best of hypotheses": 0.236
+ },
+ "te": {
+  "n": 40,
+  "writer (IndicConformer)": 0.1537,
+  "MBR selection (all)": 0.1842,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.1583,
+  "ROVER writer+MMS+Qwen (hi only)": 0.1537,
+  "oracle best of hypotheses": 0.1507
+ },
+ "pooled": {
+  "n": 272,
+  "writer (IndicConformer)": 0.1391,
+  "MBR selection (all)": 0.1979,
+  "ROVER writer+MMS+Whisper(+Qwen)": 0.1478,
+  "ROVER writer+MMS+Qwen (hi only)": 0.1387,
+  "oracle best of hypotheses": 0.1292
+ },
+ "paired_bootstrap_vs_writer": {
+  "MBR selection (all)": {
+   "diff": 0.0591,
+   "ci95": [
+    0.0465,
+    0.072
+   ]
+  },
+  "ROVER writer+MMS+Whisper(+Qwen)": {
+   "diff": 0.0087,
+   "ci95": [
+    0.0048,
+    0.013
+   ]
+  },
+  "ROVER writer+MMS+Qwen (hi only)": {
+   "diff": -0.0004,
+   "ci95": [
+    -0.0027,
+    0.0021
+   ]
+  },
+  "oracle best of hypotheses": {
+   "diff": -0.0099,
+   "ci95": [
+    -0.015,
+    -0.0058
+   ]
+  }
+ }
+}

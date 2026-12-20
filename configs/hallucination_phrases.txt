@@ -1,0 +1,31 @@
+# Whole-transcript matches only (after normalization). Known Whisper outputs on silence,
+# music or noise, mined from published lists (Granary, Careless Whisper) and from this
+# corpus's own probe run. Extend per language as new ones are found.
+thank you
+thank you thank you
+thanks for watching
+thank you for watching
+thanks for watching and please subscribe
+please subscribe
+subscribe to my channel
+like and subscribe
+see you in the next video
+bye bye
+bye
+you
+foreign
+music
+applause
+i m sorry
+okay
+subtitles by the amara org community
+सब्सक्राइब करें
+धन्यवाद
+देखने के लिए धन्यवाद
+ধন্যবাদ
+நன்றி
+ಧನ್ಯವಾದಗಳು
+ధన్యవాదాలు
+આભાર
+ശരി
+شکریہ
